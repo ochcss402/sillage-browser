@@ -586,7 +586,7 @@ public final class MainActivity extends Activity {
     }
     private View iconAction(String glyph,String label,Runnable run) {
         LinearLayout button=column(); button.setGravity(Gravity.CENTER); pad(button,1,4,1,4);
-        button.setBackground(bg(PAPER,12,Color.TRANSPARENT)); button.setMinHeight(dp(52));
+        button.setBackground(bg(PAPER,12,Color.TRANSPARENT)); button.setMinimumHeight(dp(52));
         button.setContentDescription(label); button.setClickable(true); button.setFocusable(true);
         Icon icon=new Icon(this,glyph);
         button.addView(icon,new LinearLayout.LayoutParams(dp(24),dp(24)));
